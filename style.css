@@ -1,0 +1,70 @@
+/* style.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(59, 58, 58);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 600px;
+    padding: 20px;
+    border: 2px solid #374151;
+    border-radius: 10px;
+    background-color: #b9bcc2;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Input */
+.input-box{
+    position: relative;
+    width: 500px;
+    margin: auto;
+}
+.input-box  input{
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 20px;
+    width: 300px;
+}
+
+/* Button */
+.input-box button {
+    font-size: 20px;
+    padding: 10px 15px;
+    margin-top: 10px;
+    background-color: #facc15;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.input-box button:hover {
+    background-color: #eab308;
+}
+.input-box input::-webkit-calender-picker-indicator{
+    top:0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    position: absolute;
+    background-position: calc(100%, -10px);
+    background-size: 30px;
+    cursor: pointer;
+   
+}
